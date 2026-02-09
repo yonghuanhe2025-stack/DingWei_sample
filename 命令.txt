@@ -1,0 +1,6 @@
+python train.py --data data/sample/W002.csv --out checkpoints/W002 --epochs 300 --batch 8
+python eval_dataset.py --ckpt checkpoints/W002/best.pt --meta checkpoints/W002/meta.json --data data/sample/W002.csv --out eval_W002.csv
+python plot_traj.py --eval eval_W002.csv --out traj_W002.png
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIzMjAyNzViMC1iOTI4LTRlNWEtYWE1Yi0wM2EzODNjMTNkODgiLCJpZCI6MzQwNDk5LCJpYXQiOjE3NzAxMDE2NDR9.HyTm45-uUow9rLpFjN1JH4LkuXFtBq1CDYGHt8S6o3g

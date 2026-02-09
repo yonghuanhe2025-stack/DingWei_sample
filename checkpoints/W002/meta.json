@@ -1,0 +1,17 @@
+{
+  "path": "data/sample/W002.csv",
+  "missing_rssi": -100.0,
+  "max_stations": 100,
+  "normalize_rssi": true,
+  "station_cols": [
+    "rssi_4A_3F_DA_69_4C_2E",
+    "rssi_6A_C6_3A_FC_05_3A",
+    "rssi_6A_C6_3A_FC_0B_0F",
+    "rssi_E2_98_06_1C_C0_5B"
+  ],
+  "frame": {
+    "lat0": 30.76926745546875,
+    "lon0": 103.9860086798177,
+    "alt0": 484.3315234375
+  }
+}
